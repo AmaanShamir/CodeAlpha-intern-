@@ -1,0 +1,17 @@
+# Preset config for MNIST experiments
+# Use this as a starting point for MNIST training runs.
+
+# Number of epochs to train
+epochs: 5
+
+# Batch size for training and evaluation
+batch_size: 64
+
+# Learning rate for the optimizer
+learning_rate: 0.001
+
+# Directory where checkpoints will be saved
+checkpoint_dir: "checkpoints/mnist/"
+
+# Whether to resume from the latest checkpoint if present
+resume: false

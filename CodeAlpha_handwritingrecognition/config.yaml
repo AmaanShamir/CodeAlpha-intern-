@@ -1,0 +1,17 @@
+# Example config file for training
+# Use this to set common training parameters and share experiments.
+
+# Number of epochs to run (how many passes over the training set)
+epochs: 5
+
+# Batch size for training and evaluation
+batch_size: 32
+
+# Learning rate for the optimizer (e.g., Adam)
+learning_rate: 1e-3
+
+# Directory where checkpoints will be saved
+checkpoint_dir: checkpoints
+
+# Whether to resume from the latest checkpoint if present
+resume: false

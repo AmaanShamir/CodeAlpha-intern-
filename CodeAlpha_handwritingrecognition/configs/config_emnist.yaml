@@ -1,0 +1,17 @@
+# Preset config for EMNIST experiments
+# Use this for larger EMNIST runs (more classes / data).
+
+# Number of epochs to train
+epochs: 10
+
+# Batch size for training and evaluation
+batch_size: 128
+
+# Learning rate for the optimizer
+learning_rate: 0.0005
+
+# Directory where checkpoints will be saved
+checkpoint_dir: "checkpoints/emnist/"
+
+# Whether to resume from the latest checkpoint if present
+resume: false

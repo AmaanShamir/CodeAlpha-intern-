@@ -1,0 +1,62 @@
+---
+# GitHub Actions workflow: run tests on push and pull requests
+# - Document start marker (---) added for yamllint compliance.
+# - Ensure Unix-style line endings (LF) to satisfy linters and CI environments.
+# - Matrix testing ensures compatibility across multiple Python versions.
+
+name: Python tests
+
+on:
+  push: {}
+  pull_request: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUNBUFFERED: 1  # ensure real-time test logs
+
+    strategy:
+      # Matrix lets us run the same job across multiple Python versions to ensure compatibility
+      matrix:
+        python-version: [3.9, 3.10, 3.11]
+
+    steps:
+      - name: Checkout repository
+        # Checkout the repository so the workflow can access the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        # Use the official action to set up the requested Python version from the matrix
+        uses: actions/setup-python@v4
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Cache pip
+        # Cache pip's download cache to speed up subsequent installs across matrix runs
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          # Use a folded scalar (>) to wrap the long key expression across lines
+          # This keeps each line under 80 characters for yamllint while preserving the value.
+          key: >
+            ${{ runner.os }}-pip-${{ matrix.python-version }}-
+            ${{ hashFiles('**/requirements.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-pip-${{ matrix.python-version }}
+            ${{ runner.os }}-pip-
+
+      - name: Install dependencies
+        # Upgrade pip and install requirements from requirements.txt
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Run tests
+        # Run the pytest suite; any failing test will make the job fail (non-zero exit)
+        run: python -m pytest -q
+
+# Notes:
+# - No "yes"/"on" tokens were present that required replacement with YAML booleans.
+# - Long lines were wrapped using YAML's folded style to satisfy line-length linting.
+

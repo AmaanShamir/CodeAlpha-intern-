@@ -1,0 +1,33 @@
+# Python cache and test artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Data, results, models, checkpoints
+CodeAlpha_creditscoring/data/
+CodeAlpha_creditscoring/models/
+CodeAlpha_handwritingrecognition/data/
+CodeAlpha_handwritingrecognition/results/
+checkpoints/
+*.pth
+*.pt
+*.pkl
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
