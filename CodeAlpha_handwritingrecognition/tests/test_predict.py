@@ -1,4 +1,4 @@
-"""Tests for predict.py
+﻿"""Tests for predict.py
 
 Creates a tiny synthetic image and a simple model checkpoint with a forced bias so the
 predicted class is deterministic. Runs predict.predict() and verifies the output is
@@ -75,3 +75,4 @@ def test_predict_with_cuda(tmp_path, capsys):
     predict.predict(str(img_path), dataset="MNIST", checkpoint_dir=str(ckpt_dir), device="cuda")
     captured = capsys.readouterr()
     assert "Predicted digit:" in captured.out
+

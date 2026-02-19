@@ -1,4 +1,4 @@
-"""
+﻿"""
 utils.py
 
 Utility helpers for model saving/loading and device management.
@@ -113,3 +113,4 @@ def to_device(obj: Any, device: str) -> Any:
 
 
 __all__ = ["save_model", "load_model", "get_device", "to_device"]
+

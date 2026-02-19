@@ -1,4 +1,4 @@
-"""Smoke test for train.py
+﻿"""Smoke test for train.py
 
 This smoke test runs the training loop for a single epoch on a tiny synthetic
 in-memory dataset to ensure the training loop completes, checkpoints are written,

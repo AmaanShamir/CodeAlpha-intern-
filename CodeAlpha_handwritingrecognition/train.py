@@ -1,11 +1,11 @@
-"""
+﻿"""
 train.py
 
 TASK-3: Handwritten Character Recognition
 ----------------------------------------
-• Dataset: MNIST (digits), EMNIST (characters)
-• Model: CNN (core requirement)
-• Extendable to CRNN (future work – not mixed here)
+â€¢ Dataset: MNIST (digits), EMNIST (characters)
+â€¢ Model: CNN (core requirement)
+â€¢ Extendable to CRNN (future work â€“ not mixed here)
 
 This script trains a CNN classifier for single handwritten characters.
 """
@@ -178,3 +178,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

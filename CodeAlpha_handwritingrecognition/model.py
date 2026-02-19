@@ -1,4 +1,4 @@
-"""model.py
+﻿"""model.py
 
 Convolutional neural network for handwritten character recognition.
 
@@ -133,3 +133,4 @@ class CNNModel(nn.Module):
 
 
 __all__ = ["CNNModel"]
+

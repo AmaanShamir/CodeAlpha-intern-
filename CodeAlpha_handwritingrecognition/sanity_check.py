@@ -1,4 +1,4 @@
-"""sanity_check.py
+﻿"""sanity_check.py
 
 Lightweight script to verify project dependencies and dataloaders at a glance.
 
@@ -128,8 +128,9 @@ def main() -> None:
         print("Sanity check failed:", e)
         sys.exit(1)
 
-    print("Sanity check passed ✅")
+    print("Sanity check passed âœ…")
 
 
 if __name__ == "__main__":
     main()
+

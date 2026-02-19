@@ -1,4 +1,4 @@
-"""
+﻿"""
 predict.py
 
 Objective:
@@ -11,7 +11,7 @@ from utils import load_model
 
 
 def predict_credit():
-    print("📦 Loading trained model...")
+    print("ðŸ“ Loading trained model...")
     model = load_model()
 
     # ---------------------------------
@@ -21,13 +21,13 @@ def predict_credit():
     # [income, debts, payment_history, credit_utilization]
     sample_data = np.array([[50000, 12000, 0.85, 0.30]])
 
-    print("🔍 Making prediction...")
+    print("ðŸ” Making prediction...")
     prediction = model.predict(sample_data)[0]
     probability = model.predict_proba(sample_data)[0][1]
 
     result = "Good Credit" if prediction == 1 else "Bad Credit"
 
-    print("\n✅ Credit Scoring Result")
+    print("\nâœ… Credit Scoring Result")
     print("------------------------")
     print(f"Prediction : {result}")
     print(f"Confidence : {probability:.2f}")
@@ -35,3 +35,4 @@ def predict_credit():
 
 if __name__ == "__main__":
     predict_credit()
+

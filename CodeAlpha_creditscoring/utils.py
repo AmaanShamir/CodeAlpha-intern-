@@ -1,4 +1,4 @@
-import joblib
+﻿import joblib
 from pathlib import Path
 
 
@@ -15,3 +15,4 @@ def load_model(path):
     Load trained ML model from disk
     """
     return joblib.load(path)
+

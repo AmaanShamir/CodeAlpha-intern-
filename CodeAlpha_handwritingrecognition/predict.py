@@ -1,4 +1,4 @@
-"""
+﻿"""
 predict.py
 
 Robust inference script for handwritten digit / character recognition.
@@ -46,7 +46,7 @@ def get_transform(dataset: str) -> transforms.Compose:
     return transforms.Compose([
         transforms.Grayscale(num_output_channels=1),
 
-        # 🔥 Critical fix: MNIST / EMNIST expect white digit on black background
+        # ðŸ”¥ Critical fix: MNIST / EMNIST expect white digit on black background
         transforms.Lambda(lambda img: ImageOps.invert(img)),
 
         transforms.Resize((28, 28)),
@@ -109,15 +109,15 @@ def predict(
 
     device = device or get_device()
 
-    # 🔥 Auto-detect number of classes
+    # ðŸ”¥ Auto-detect number of classes
     num_classes = infer_num_classes_from_checkpoint(model_path)
 
     # Safety check
     if dataset == "MNIST" and num_classes != 10:
-        print(f"⚠️ Warning: MNIST selected but checkpoint has {num_classes} classes")
+        print(f"âš ï¸ Warning: MNIST selected but checkpoint has {num_classes} classes")
 
     if dataset == "EMNIST" and num_classes not in (26, 47):
-        print(f"⚠️ Warning: EMNIST selected with unusual class count: {num_classes}")
+        print(f"âš ï¸ Warning: EMNIST selected with unusual class count: {num_classes}")
 
     # Load model
     model = load_model(lambda: CNNModel(num_classes=num_classes), model_path, device)
@@ -155,3 +155,4 @@ if __name__ == "__main__":
         checkpoint_path=args.checkpoint,
         device=args.device
     )
+

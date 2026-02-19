@@ -1,8 +1,8 @@
-# Handwritten Character Recognition using PyTorch
+﻿# Handwritten Character Recognition using PyTorch
 
 A beginner-friendly project to train and evaluate a handwritten character recognition model using PyTorch. The project includes a Jupyter notebook for exploration and a simple CLI script to train models on datasets such as MNIST.
 
-## Installation ✅
+## Installation âœ…
 
 1. Create and activate a virtual environment (recommended):
 
@@ -18,10 +18,10 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### GPU Support (Optional) ⚙️
+### GPU Support (Optional) âšï¸
 
-- By default, `requirements.txt` installs a CPU‑only version of PyTorch so the project works on any system.
-- If you have an NVIDIA GPU and want GPU acceleration, install a CUDA‑enabled PyTorch build from the official PyTorch site: https://pytorch.org/get-started/locally/
+- By default, `requirements.txt` installs a CPUâ€‘only version of PyTorch so the project works on any system.
+- If you have an NVIDIA GPU and want GPU acceleration, install a CUDAâ€‘enabled PyTorch build from the official PyTorch site: https://pytorch.org/get-started/locally/
 - Short example pip command for CUDA 11.8:
 
 ```bash
@@ -30,7 +30,7 @@ pip install torch==2.2.0+cu118 torchvision==0.17.0+cu118 --index-url https://dow
 
 *(Use the dropdowns on the PyTorch page to pick your OS, package manager, Python version, and CUDA version; the site will show a ready-to-run command.)*
 
-## Run the Jupyter Notebook 📝
+## Run the Jupyter Notebook ðŸ“
 
 To open the interactive notebook for exploration and visualizations:
 
@@ -38,7 +38,7 @@ To open the interactive notebook for exploration and visualizations:
 jupyter notebook handwritten_recognition.ipynb
 ```
 
-## Run the CLI training script ▶️
+## Run the CLI training script â–ï¸
 
 To run training from the command line (example uses MNIST):
 
@@ -46,7 +46,7 @@ To run training from the command line (example uses MNIST):
 python train.py --dataset MNIST
 ```
 
-### Running training with a config file 🧾
+### Running training with a config file ðŸ¾
 
 You can store common training settings in a YAML or JSON config file and pass it to the script with `--config`.
 This makes experiments reproducible and easy to share.
@@ -74,12 +74,12 @@ You can still override any config value from the CLI; for example, to override e
 python train.py --config config.yaml --epochs 10
 ```
 
-## Experiment Presets 🚀
+## Experiment Presets ðŸš€
 
 The `configs/` folder contains example presets you can use directly or adapt for experiments:
 
-- `configs/config_mnist.yaml` — A small, fast MNIST preset (good for quick tests).
-- `configs/config_emnist.yaml` — A larger EMNIST preset for longer runs.
+- `configs/config_mnist.yaml` â€” A small, fast MNIST preset (good for quick tests).
+- `configs/config_emnist.yaml` â€” A larger EMNIST preset for longer runs.
 
 Example (run MNIST preset):
 
@@ -93,7 +93,7 @@ CLI arguments always override config values; for example, to change epochs on th
 python train.py --config configs/config_mnist.yaml --epochs 10
 ```
 
-## Inference 🧪
+## Inference ðŸª
 
 Use `predict.py` to run the trained model on a single image. Images should contain a
 handwritten character and will be converted to grayscale and resized to 28x28.

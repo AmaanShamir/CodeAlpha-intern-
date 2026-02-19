@@ -1,4 +1,4 @@
-"""Tests for data.py
+﻿"""Tests for data.py
 
 Note: Some tests intentionally use very small datasets which can trigger warnings
 (e.g., "Length of split at index 1 is 0"). These warnings are expected for those
@@ -233,3 +233,4 @@ def test_batch_size_one_and_large_batch(monkeypatch):
     train_loader, val_loader, test_loader = get_dataloaders(dataset="MNIST", batch_size=big_batch, num_workers=0, pin_memory=False)
     images, labels = next(iter(train_loader))
     assert 1 <= images.shape[0] <= len(train_loader.dataset)
+

@@ -1,5 +1,5 @@
-# =====================================================
-# PHASE 3: Credit Scoring – Model Comparison & Tuning
+﻿# =====================================================
+# PHASE 3: Credit Scoring â€“ Model Comparison & Tuning
 # =====================================================
 
 import pandas as pd
@@ -29,7 +29,7 @@ from xgboost import XGBClassifier
 # -------------------------
 # 1. Load Dataset (FIXED)
 # -------------------------
-print("🚀 Phase 3 script started")
+print("ðŸš€ Phase 3 script started")
 
 columns = [
     "status", "duration", "credit_history", "purpose", "amount",
@@ -41,13 +41,13 @@ columns = [
 
 df = pd.read_csv(
     "data/german_credit.csv",
-    sep=r"\s+",          # ✅ FIX
+    sep=r"\s+",          # âœ… FIX
     header=None,
     names=columns,
-    engine="python"      # ✅ FIX
+    engine="python"      # âœ… FIX
 )
 
-print("✅ Dataset loaded successfully")
+print("âœ… Dataset loaded successfully")
 print("Shape:", df.shape)
 print(df.head())
 
@@ -155,7 +155,7 @@ for name, model in models.items():
 # 9. Results table
 # -------------------------
 results_df = pd.DataFrame(results).T
-print("\n📊 MODEL COMPARISON")
+print("\nðŸ“Š MODEL COMPARISON")
 print(results_df.round(4))
 
 
@@ -176,4 +176,5 @@ plt.grid(True)
 plt.show()
 
 
-print("\n✅ Phase 3 completed successfully")
+print("\nâœ… Phase 3 completed successfully")
+

@@ -1,4 +1,4 @@
-"""Tests for utils.py
+﻿"""Tests for utils.py
 
 Covers save/load helpers and device utilities.
 Uses pytest fixtures (tmp_path) for temporary file operations and keeps tests small and focused.
@@ -81,3 +81,4 @@ def test_to_device_tensor_and_model_and_containers() -> None:
     assert moved["list"][0].device.type == device
     assert moved["tuple"][0].device.type == device
     assert moved["tensor"].device.type == device
+

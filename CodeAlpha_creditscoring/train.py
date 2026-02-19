@@ -1,4 +1,4 @@
-# =========================
+﻿# =========================
 # Phase 2: Improved Preprocessing + Evaluation
 # =========================
 
@@ -39,7 +39,7 @@ df = pd.read_csv(
     ]
 )
 
-# Target: 1 = good credit, 2 = bad credit → binary
+# Target: 1 = good credit, 2 = bad credit â†’ binary
 df["target"] = df["target"].map({1: 1, 2: 0})
 
 
@@ -108,7 +108,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 # 7. Train Model
 # =========================
 
-print("🚀 Training Logistic Regression with OneHotEncoder...")
+print("ðŸš€ Training Logistic Regression with OneHotEncoder...")
 model.fit(X_train, y_train)
 
 
@@ -125,7 +125,7 @@ recall = recall_score(y_test, y_pred)
 f1 = f1_score(y_test, y_pred)
 roc_auc = roc_auc_score(y_test, y_prob)
 
-print("\n📊 Evaluation Metrics")
+print("\nðŸ“Š Evaluation Metrics")
 print(f"Accuracy  : {accuracy:.4f}")
 print(f"Precision : {precision:.4f}")
 print(f"Recall    : {recall:.4f}")
@@ -141,4 +141,5 @@ print(classification_report(y_test, y_pred))
 # =========================
 
 save_model(model, "models/credit_model.pkl")
-print("\n💾 Model saved to models/credit_model.pkl")
+print("\nðŸ’¾ Model saved to models/credit_model.pkl")
+

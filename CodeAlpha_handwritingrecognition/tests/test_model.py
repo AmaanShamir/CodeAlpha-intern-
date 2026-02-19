@@ -1,4 +1,4 @@
-"""Tests for CNNModel in model.py
+﻿"""Tests for CNNModel in model.py
 
 Lightweight unit test that verifies forward pass output shape for a dummy batch.
 Run with: python -m pytest -q
@@ -28,3 +28,4 @@ def test_cnn_forward_shape() -> None:
     # Assert output shape
     assert isinstance(outputs, torch.Tensor)
     assert outputs.shape == (8, 10), f"Expected output shape (8, 10), got {outputs.shape}"
+

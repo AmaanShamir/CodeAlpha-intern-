@@ -1,4 +1,4 @@
-from torchvision import datasets as tv_datasets
+﻿from torchvision import datasets as tv_datasets
 from PIL import Image
 import numpy as np
 import torch
@@ -45,3 +45,4 @@ for ds in ['MNIST', 'EMNIST']:
     print('val batch images shape:', vb[0].shape)
     tb2 = next(iter(test_loader))
     print('test batch images shape:', tb2[0].shape)
+

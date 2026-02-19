@@ -1,4 +1,4 @@
-# preprocess.py
+﻿# preprocess.py
 """
 Data loading and preprocessing for Credit Scoring Model.
 
@@ -43,8 +43,8 @@ def load_and_preprocess_data(csv_path):
     df = pd.read_csv(csv_path, sep=" ", header=None, names=columns)
 
     # Target conversion:
-    # 1 = Good credit → 1
-    # 2 = Bad credit  → 0
+    # 1 = Good credit â†’ 1
+    # 2 = Bad credit  â†’ 0
     df["target"] = df["target"].map({1: 1, 2: 0})
 
     # Separate features and target
@@ -74,3 +74,4 @@ def load_and_preprocess_data(csv_path):
     )
 
     return X_train, X_test, y_train, y_test
+
